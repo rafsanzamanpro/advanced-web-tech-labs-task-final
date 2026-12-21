@@ -1,0 +1,145 @@
+.app {
+  min-height: 100vh;
+}
+
+.dashboardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-large);
+  padding: 20px 6%;
+  color: white;
+  background: var(--color-primary);
+}
+
+.dashboardHeader h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.dashboardHeader p {
+  margin: 6px 0 0;
+  color: #e3e9ff;
+}
+
+.dashboardNav {
+  display: flex;
+  gap: var(--space-large);
+}
+
+.dashboardNav a:hover {
+  text-decoration: underline;
+}
+
+.dashboard {
+  width: min(1100px, 90%);
+  margin: 36px auto;
+}
+
+.welcomeSection {
+  margin-bottom: var(--space-large);
+}
+
+.welcomeSection h2,
+.studentsSection > h2 {
+  margin: 0 0 var(--space-small);
+}
+
+.welcomeSection p,
+.studentInfo p {
+  color: var(--color-muted);
+}
+
+.statsSection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-medium);
+  margin-bottom: 36px;
+}
+
+.statBadge {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-small);
+  padding: var(--space-large);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.statLabel {
+  color: var(--color-muted);
+}
+
+.statValue {
+  font-size: 24px;
+}
+
+.studentGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-medium);
+  margin-top: var(--space-medium);
+}
+
+.studentCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-medium);
+  padding: var(--space-large);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #1725540a;
+}
+
+.studentInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-medium);
+}
+
+.studentInfo h2,
+.studentInfo p {
+  margin: 4px 0;
+}
+
+.studentAvatar {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  place-items: center;
+  background: #eef2ff;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.courseList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-small);
+}
+
+.courseTag {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .dashboardHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboardNav {
+    flex-wrap: wrap;
+    gap: var(--space-medium);
+  }
+
+  .statsSection,
+  .studentGrid {
+    grid-template-columns: 1fr;
+  }
+}
