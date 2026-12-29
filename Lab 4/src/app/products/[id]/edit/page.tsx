@@ -29,7 +29,6 @@ export default function EditProduct() {
 
   async function replaceProduct(form: FormValues) {
     try {
-      // PUT sends every editable field
       await axios.put(`${API_URL}/products/${id}`, {
         name: form.name,
         description: form.description,

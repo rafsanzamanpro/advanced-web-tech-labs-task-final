@@ -14,7 +14,6 @@ export type ProductInput = {
   isActive: boolean;
 };
 
-// backend may return the data directly or inside { data: ... }
 export function unwrap<T>(body: unknown): T {
   const wrapped = body as { data?: T };
   return wrapped?.data !== undefined ? wrapped.data : (body as T);
