@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #1d4ed8;
+  --border-color: #cbd5e1;
+  --title-size: 1.25rem;
+  --text-size: 0.95rem;
+  --space: 1rem;
+}

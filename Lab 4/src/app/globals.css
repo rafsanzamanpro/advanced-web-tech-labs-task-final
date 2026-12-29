@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-dark: #115e59;
+}
+
+@layer components {
+  .input {
+    @apply w-full rounded-md border border-gray-300 bg-white p-2 focus:outline-none focus:ring-2 focus:ring-brand dark:border-gray-600 dark:bg-gray-800;
+  }
+  .link {
+    @apply text-brand underline hover:text-brand-dark dark:text-teal-300 dark:hover:text-teal-200;
+  }
+}

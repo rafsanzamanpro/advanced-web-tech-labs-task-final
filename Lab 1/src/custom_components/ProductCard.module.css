@@ -1,0 +1,12 @@
+.card {
+  border: 1px solid var(--border-color);
+  padding: var(--space);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-size: var(--text-size);
+}
+.title {
+  color: var(--primary-color);
+  font-size: var(--title-size);
+  font-weight: bold;
+}
